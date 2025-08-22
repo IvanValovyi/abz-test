@@ -41,7 +41,7 @@ export default function ContactUs() {
 
   return (
     <div className="flex flex-col">
-      <h2 className="text-4xl md:text-5xl font-bold mb-6 text-center">
+      <h2 className="text-4xl md:text-5xl font-bold mb-6 text-center text-gray-100">
         Have Questions?
       </h2>
       <section className="w-full max-w-5xl mx-auto p-8 bg-gray-900 shadow-lg md:rounded-2xl">

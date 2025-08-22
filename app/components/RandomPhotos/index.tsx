@@ -21,7 +21,7 @@ export default async function RandomPhotos() {
 
   return (
     <div className="flex flex-col px-2 md:px-0">
-      <h2 className="text-4xl md:text-5xl font-bold mb-6 text-center">
+      <h2 className="text-4xl md:text-5xl font-bold mb-6 text-center text-gray-100">
         Random Photos
       </h2>
       <div className="flex gap-3 md:gap-6 flex-col md:flex-row">
